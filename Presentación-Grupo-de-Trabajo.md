@@ -28,7 +28,7 @@ Estudiante de séptimo semestre de Ingeniería de Sistemas con énfasis en el de
 * VBA
 #
 ### Nicolás Restrepo
-![](https://avatars2.githubusercontent.com/u/30277119?v=4&u=c6a719d8d5633822b99c713914d145cfbc39010a&s=400)
+![](https://avatars2.githubusercontent.com/u/30277119?v=4&u=c6a719d8d5633822b99c713914d145cfbc39010a&s=150)
 
 Soy estudiante de 7mo semestre de Ingeniería de Sistemas en la Pontifica Universidad Javeriana, mi interés principal en la carrera es la construcción de software. Externo a la carrera me apasiona la lectura, el cine y la música.
 
