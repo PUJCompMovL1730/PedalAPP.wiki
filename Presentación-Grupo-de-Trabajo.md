@@ -11,6 +11,8 @@ PedalAPP, una aplicación que modernizará la forma en que montamos bicicleta
 ![](https://avatars2.githubusercontent.com/u/30246409?v=4&u=a887583d54297d33c8a6a5e4702dd7ee6dc2cec6&s=150)
 
 Estudiante de séptimo semestre de Ingeniería de Sistemas. Me gusta el desarrollo de software y me interesa seguir teniendo herramientas para poder hacer mis propias aplicaciones. También me ha llamado la atención el diseño gráfico.
+
+Sé programar principalmente en C, C++, Java y SQL. También entiendo algo de Python.
 ### Jesús Pineda
 
 ![](https://avatars0.githubusercontent.com/u/30247058?v=4&u=36d088a9cf920f5d6731c120228b5be43cb522a0&s=150)
