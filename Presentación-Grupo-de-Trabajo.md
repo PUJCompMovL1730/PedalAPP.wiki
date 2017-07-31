@@ -7,7 +7,7 @@ PedalAPP, una aplicación que modernizará la forma en que montamos bicicleta
 ## Integrantes
 
 ### Juan Pablo Castiblanco
-Estudiante de séptimo semestre de Ingeniería de Sistemas. Me interesa el desarrollo de software.
+Estudiante de séptimo semestre de Ingeniería de Sistemas. Me gusta el desarrollo de software y me interesa poder hacer mis propios programas 
 
 ### Jesús Pineda
 
