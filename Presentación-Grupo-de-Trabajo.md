@@ -38,3 +38,7 @@ Manejo los lenguajes de programación: C, C++, SQL.
 
 #
 ### Christian Rojas
+
+Estudiante sexto semestre Ingenieria de sistemas 
+
+Lenguaes de programacion: java, java, html, php, SQL.
