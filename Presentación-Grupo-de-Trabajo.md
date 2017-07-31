@@ -29,6 +29,7 @@ Estudiante de séptimo semestre de Ingeniería de Sistemas con énfasis en el de
 #
 ### Nicolás Restrepo
 Soy estudiante de 7mo semestre de Ingeniería de Sistemas en la Pontifica Universidad Javeriana, mi interés principal en la carrera es la construcción de software. Externo a la carrera me apasiona la lectura, el cine y la música.
+
 Manejo los lenguajes de programación: C, C++, SQL.
 
 
