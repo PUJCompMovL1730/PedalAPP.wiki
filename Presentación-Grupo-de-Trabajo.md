@@ -1,14 +1,29 @@
-# ¿Cómo nos hacemos llamar?
-Nuestro grupo se llama Pocket Ideas
-# Nombre del proyecto
-PedalAPP
-# Integrantes
+### ¿Cómo nos hacemos llamar?
+Nuestro grupo de desarrollo se llama **P**ocket **I**deas (PI π).
 
-## Juan Pablo Castiblanco
+### Nombre del proyecto
+PedalAPP, una aplicación que modernizará la forma en que montamos bicicleta
+
+## Integrantes
+
+### Juan Pablo Castiblanco
 Estudiante de 7mo semestre de ingeniería de sistemas. Me interesa el desarrollo de software.
+#
+### Jesús Pineda
 
-## Jesús Pineda
+![](https://avatars0.githubusercontent.com/u/30247058?v=4&u=36d088a9cf920f5d6731c120228b5be43cb522a0&s=150)
 
-## Nicolás Restrepo
+Estudiante de séptimo semestre de Ingeniería de Sistemas con énfasis en el desarrollo y la construcción de software. en la Pontificia Universidad Javeriana. Me enfoco principalmente en la progrmación, aunque tengo una gran afición por el diseño de software, y externo a la ingeniería me gusta la lectura, el desarrollo audiovisual y el diseño.
 
-## Christian Rojas
+### Lenguajes de programación
+
+* C
+* C++
+* Java
+* SQL
+* VBA
+#
+### Nicolás Restrepo
+
+#
+### Christian Rojas
