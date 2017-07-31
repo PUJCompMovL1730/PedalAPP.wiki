@@ -8,7 +8,7 @@ PedalAPP, una aplicación que modernizará la forma en que montamos bicicleta
 
 ### Juan Pablo Castiblanco
 
-![](https://avatars2.githubusercontent.com/u/30246409?v=4&u=a887583d54297d33c8a6a5e4702dd7ee6dc2cec6&s=400)
+![](https://avatars2.githubusercontent.com/u/30246409?v=4&u=a887583d54297d33c8a6a5e4702dd7ee6dc2cec6&s=150)
 
 Estudiante de séptimo semestre de Ingeniería de Sistemas. Me gusta el desarrollo de software y me interesa seguir teniendo herramientas para poder hacer mis propias aplicaciones. También me ha llamado la atención el diseño gráfico.
 ### Jesús Pineda
