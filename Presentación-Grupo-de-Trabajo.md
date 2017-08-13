@@ -41,6 +41,6 @@ Manejo los lenguajes de programación: Java,C,C++,SQL.
 
 ![](https://avatars2.githubusercontent.com/u/30396992?v=4&u=20ab63c87a1e5132b1b2eb9bc1075880dd8b8a56&s=150)
 
-Estudiante sexto semestre Ingenieria de sistemas 
+Estudiante sexto semestre Ingeniería de Sistemas 
 
 Lenguajes de programacion:  Java, html, php, SQL,C++.
