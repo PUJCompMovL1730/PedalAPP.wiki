@@ -6,3 +6,5 @@ En esta sección encontrara todos los entregables correspondientes a el diseño 
 
 [Presentación Segunda Entrega](https://github.com/PUJCompMovL1730/PedalAPP/blob/master/Presentacion%20-%20PedalAPP%202da%20Entrega.pdf)
 
+[Presentación de la sustentación final](https://github.com/PUJCompMovL1730/PedalAPP/blob/master/Presentaci%C3%B3n%20-%20PedalAPP%203ra%20Entrega.pdf)
+
